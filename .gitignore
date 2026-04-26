@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+dist/
+.angular/
+
+# Environment
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+vortex-api/temp_*
+vortex-api/vortex_*

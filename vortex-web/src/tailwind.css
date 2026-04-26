@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #5d5cff;
+  --color-primary-dim: #4744ea;
+  --color-background: #0e0e13;
+  --color-surface: #131319;
+  --color-surface-light: #19191f;
+  --color-surface-hover: #1f1f26;
+  --color-text-main: #f9f5fd;
+  --color-text-muted: #acaab1;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-text-main font-body antialiased;
+    margin: 0;
+    padding: 0;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface/80 backdrop-blur-xl border border-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.4)];
+  }
+  
+  .neon-glow {
+    @apply shadow-[0_0_20px_rgba(93,92,255,0.4)];
+  }
+
+  .neon-text {
+    text-shadow: 0 0 10px rgba(93,92,255,0.6);
+  }
+}
